@@ -1,0 +1,13 @@
+{
+  "title": "项目工作台",
+  "pages": [
+    {
+      "id": "home",
+      "title": "项目卡片",
+      "entry": "index.html"
+    }
+  ],
+  "endpoints": {},
+  "pin": true,
+  "description": "工作台插件本体：项目卡片墙与三路通道体检"
+}

@@ -1,0 +1,4 @@
+# dsh-worktable 挂载层：只插入插件条目，宿主半区路由/接口写死在 lib/index.js 里。
+- insert:
+    - id: worktable
+      name: dsh-worktable
